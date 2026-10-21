@@ -1,5 +1,3 @@
-# data-center-housing-code
-Replication code for the paper on data centers and housing markets
 # Replication code: *The Hidden Cost of Large Data Centers for Nearby Homeowners*
 
 Code for the estimates, tables and figures in the main text. Supplementary-material code will be added later.
@@ -9,7 +7,7 @@ Code for the estimates, tables and figures in the main text. Supplementary-mater
 The analysis uses licensed, non-redistributable data:
 
 - Housing transactions: CoreLogic (Cotality) Owner Transfer and Property files (1990–October 2024) and ATTOM Data Recorder, Tax Assessor and Assessor History datasets accessed through the Dewey Data platform (November 2024–December 2025). Both are available from the vendors under license.
-- Data center sites: the site panel assembled by the authors (coordinates, opening years, reported capacity and floor area, status) is available from the corresponding author on reasonable request; the underlying commercial database is licensed and cannot be redistributed.
+- Data center sites: the site records come from the Aterio data center database, obtained under a license that does not permit redistribution, supplemented with public operator, press and local-government records. The 2,507-site panel assembled from them (coordinates, opening years, reported capacity and floor area, status) is available from the corresponding author on reasonable request.
 - Census and ACS tract characteristics and TIGER/Line boundaries are public (downloaded by the figure scripts).
 
 No data are included in this repository. The scripts expect the server release used in the paper (`releases/20260903_v3`) and the run directories named below; paths are set in each `00_project_paths.do` and at the top of the Python scripts.
@@ -54,4 +52,5 @@ Each `.do` file reads its inputs, settings and output folder from environment va
 Run order: `01` (prep and grid) → `02`, `03`, `05`, `06` (each reads the grid panel or the pooled transactions written by `01`) → `04` (its own ZIP-year prep) → `07`.
 
 The run directories referenced inside the scripts are the ones reported in the paper: `run_20260909_130709_uDqJUe` (panel and distance bands), `run_20260910_085641_pX78u4` (Table 1, Figure 4), `run_20260922_211725_531nM0` (Figure 6), `run_20260925_151103_xY3P6X` (Figure 7), `run_20261004_102904_FCjU2A` (Table 2 inputs).
+
 
